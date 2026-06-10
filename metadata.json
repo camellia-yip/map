@@ -1,0 +1,6 @@
+{
+  "name": "OpenSU3D Cognitive Map",
+  "description": "An interactive, rotatable, and zoomable 3D cognitive map of the OpenSU3D open-world scene understanding paper, with integrated AI discussion chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
